@@ -2,11 +2,11 @@
 * Written in JavaScript, Handlebars.js is a compiler that takes any HTML and Handlebars expression and compiles them to a JavaScript function. 
 
 * Adding handlebars to your project 
- From File
-<script src="handlebars-v2.0.0.js"></script>
+    From File
+    <script src="handlebars-v2.0.0.js"></script>
 
- From CDN
-<script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/2.0.0/handlebars.js"></script>
+    From CDN
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/2.0.0/handlebars.js"></script>
 
 * The recommended way of adding templates to your page is by including them in <script> tags with a special type. They can contain HTML and text, mixed with Handlebars expressions. Expressions are wrapped in double or triple curly braces {{}}. Expressions tell Handlebars to include the value of variables or to execute helper functions. Any data that you print out in an {{ }} expression, will automatically get HTML escaped by handlebars. 
 
