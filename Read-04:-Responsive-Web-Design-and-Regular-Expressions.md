@@ -1,6 +1,6 @@
-`grid-column` is a shorthand property that can accept both 'grid-column-start' and 'grid-column-end'  at once, separated by a slash.
+`grid-column` is a shorthand property that can accept both `grid-column-start` and `grid-column-end`  at once, separated by a slash.
 
-`grid-row` is a shorthand property that can accept both 'grid-row-start' and 'grid-row-end'  at once, separated by a slash.
+`grid-row` is a shorthand property that can accept both `grid-row-start` and `grid-row-end`  at once, separated by a slash.
 
 `grid-area` accepts four values separated by slashes: `grid-row-start`, `grid-column-start`, `grid-row-end`, followed by `grid-column-end`.
 
