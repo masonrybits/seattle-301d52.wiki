@@ -1,0 +1,1 @@
+Heroku is a container-based cloud Platform as a Service (PaaS). Developers use Heroku to deploy, manage, and scale  applications written in open languages and frameworks such as Ruby, Node.js, Java, Python, Clojure, Scala, Go and PHP. You can easily deploy your code with a single command using developer tools like git, GitHub, and Docker. 
