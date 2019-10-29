@@ -1,0 +1,3 @@
+Partials are very useful you want to reuse the same HTML across multiple views. Partials can be thought of as functions, they make websites maintenance much easier, as there is no need to go and change a piece of text in every page it appears in. Instead, you can define that reusable block of code in a file and include it wherever it is needed.
+
+Including a partial in EJS is quite straightforward. You use <%- include( PARTIAL_FILE ) %> where the partial file is relative to the template you use it in.
